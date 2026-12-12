@@ -1,0 +1,6 @@
+{
+  "enabled": true,
+  "message": "The Beta test has ended. Thank you for testing!",
+  "min_beta": 1,
+  "min_beta_message": "This Beta is too old. Install the new Beta from the developer."
+}
